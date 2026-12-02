@@ -5,7 +5,7 @@ A fan English translation patch for **Girls RPG Cinderellife**, the Japan-only N
 
 **[Download the latest release](../../releases/latest)** · Project page: https://no-check9467.github.io/Girls-RPG-Cinderellife-English/
 
-<img src="images/hosting.png" width="280" alt="Hosting conversation with English reply choices"> <img src="images/dialogue.png" width="280" alt="English dialogue"> <img src="images/popups.png" width="280" alt="Redrawn English popups">
+<img src="images/popups.png" width="280" alt="Redrawn English popups">
 
 ## Translated
 - All story, request and hosting dialogue (about 66,000 lines)
