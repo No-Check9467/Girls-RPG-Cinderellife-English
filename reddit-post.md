@@ -1,6 +1,6 @@
 # Reddit post: Girls RPG Cinderellife English (v0.9 beta)
 
-Copy-paste ready. Reddit markdown only (no HTML). Use the **Markdown Editor** mode, not Fancy Pants, when you paste.
+Copy-paste ready. Reddit markdown only (no HTML). Screenshots are in `images/` (clean PNGs, emulator window bars cropped off).
 
 ---
 
@@ -21,9 +21,24 @@ Copy-paste ready. Reddit markdown only (no HTML). Use the **Markdown Editor** mo
 
 Post to one place first, wait for it to settle, then cross-post. Don't link to any ROM or game dump anywhere. Most of these subs remove the post if you do.
 
-## ATTACH
+## SCREENSHOTS
 
-Reddit lets you add images to a text post. Add 3–5 screenshots: a dialogue scene, a hosting scene, a menu, and the redrawn popups. Screenshots from the current build only.
+Upload the PNGs from `images/` in this order. The title screen goes first because it becomes the cover image in the feed.
+
+| # | File | Gallery caption (Reddit allows ~180 characters) |
+|---|---|---|
+| 1 | `title-screen.png` | Girls RPG Cinderellife, a Japan-only 3DS game, now playable in English |
+| 2 | `choose-a-topic.png` | Chatting with guests: thoughts, topic tabs, names and descriptions, all translated |
+| 3 | `boutique.png` | Boutique shelf signs, item names and shop buttons redrawn in the original style |
+| 4 | `furniture-shop.png` | Furniture shop menus, redrawn to match the game's notebook art |
+| 5 | `food-slot.png` | Food Slot mini-game: title, dish names and prompts |
+
+**Two ways to post. Pick one:**
+
+- **A. Image post (recommended for r/3DS and r/JRPG).** Choose *Images & Video*, upload the 5 files in order, add the captions above and use your chosen title. Gallery posts can't hold body text, so **paste the BODY below as your first comment** and sticky it if you can. Image posts usually get far more views than text-only ones.
+- **B. Text post.** Choose *Text*, switch to the **Fancy Pants** (rich text) editor and insert the images between the sections. Use the Markdown editor only if you skip inline images and put the link to the project page's gallery instead: https://no-check9467.github.io/Girls-RPG-Cinderellife-English/#screenshots
+
+Screenshots are from the current build only, so nothing outdated is shown.
 
 ---
 
@@ -38,7 +53,9 @@ It never left Japan. So I translated it. 🌸
 **v0.9 beta is out now.**
 
 👉 **[Download the patch (GitHub Releases)](https://github.com/No-Check9467/Girls-RPG-Cinderellife-English/releases/latest)**
-🌐 **[Project page with install guide](https://no-check9467.github.io/Girls-RPG-Cinderellife-English/)**
+🌐 **[Project page with install guide and more screenshots](https://no-check9467.github.io/Girls-RPG-Cinderellife-English/)**
+
+*(Screenshots above/attached: title screen, guest chat and topics, boutique, furniture shop and the Food Slot mini-game.)*
 
 ---
 
