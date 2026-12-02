@@ -1,9 +1,9 @@
-# Cinderellife English
+# Girls RPG Cinderellife English
 
 A fan English translation patch for **Girls RPG Cinderellife**, the Japan-only Nintendo 3DS game
 (title ID `0004000000065900`). Works on Citra / Azahar and on real 3DS consoles with Luma3DS.
 
-**[Download the latest release](../../releases/latest)** · Project page: https://no-check9467.github.io/Cinderellife-English/
+**[Download the latest release](../../releases/latest)** · Project page: https://no-check9467.github.io/Girls-RPG-Cinderellife-English/
 
 <img src="images/hosting.png" width="280" alt="Hosting conversation with English reply choices"> <img src="images/dialogue.png" width="280" alt="English dialogue"> <img src="images/popups.png" width="280" alt="Redrawn English popups">
 
