@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cinderellife English</title>
+<meta name="description" content="Fan English translation patch for Girls RPG Cinderellife (Nintendo 3DS, Japan only).">
+<style>
+  :root {
+    --bg: #fbf3f8; --card: #ffffff; --ink: #3b2636; --muted: #7e6276;
+    --accent: #d2559a; --accent-ink: #ffffff; --line: #eedbe7; --tag: #f8e2ef;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #1c1520; --card: #281e2c; --ink: #f4e6f0; --muted: #bba3b5;
+      --accent: #f08cc2; --accent-ink: #1c1520; --line: #3d2f42; --tag: #3a2638;
+    }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+         font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 0 16px; }
+  header { padding: 56px 0 32px; text-align: center; }
+  h1 { font-size: clamp(2rem, 6vw, 3.2rem); margin: 0; letter-spacing: -.02em; }
+  h1 span { color: var(--accent); }
+  .lede { color: var(--muted); max-width: 580px; margin: 12px auto 24px; }
+  .btn { display: inline-block; background: var(--accent); color: var(--accent-ink); font-weight: 600;
+         text-decoration: none; padding: 12px 22px; border-radius: 999px; }
+  .btn.ghost { background: transparent; color: var(--accent); border: 2px solid var(--accent); margin-left: 8px; }
+  .meta { color: var(--muted); font-size: .9rem; margin-top: 12px; }
+  .shots { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin: 8px 0 40px; }
+  .shots figure { margin: 0; }
+  .shots img { width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--line); display: block; }
+  .shots figcaption { color: var(--muted); font-size: .85rem; text-align: center; margin-top: 6px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; margin-bottom: 20px; }
+  h2 { margin: 0 0 12px; font-size: 1.3rem; }
+  h3 { margin: 18px 0 6px; font-size: 1.05rem; }
+  ul, ol { padding-left: 1.3em; margin: 6px 0; }
+  li { margin: 3px 0; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+  code { background: var(--tag); padding: 1px 6px; border-radius: 6px; font-size: .9em; word-break: break-all; }
+  .tag { display: inline-block; background: var(--tag); color: var(--accent); font-size: .8rem; font-weight: 600;
+         padding: 2px 10px; border-radius: 999px; margin-bottom: 8px; }
+  footer { color: var(--muted); font-size: .85rem; text-align: center; padding: 24px 0 48px; }
+  @media (max-width: 680px) {
+    .shots, .cols { grid-template-columns: 1fr; }
+    .btn.ghost { margin: 10px 0 0; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Cinderellife <span>English</span></h1>
+    <p class="lede">A fan translation of <b>Girls RPG Cinderellife</b>, the Japan-only Nintendo 3DS game.
+      Become a Neosienne in the glittering nightlife of Neo Ginza: dress up, chat with your guests,
+      collect topics and rise to the top, now in English.</p>
+    <a class="btn" href="https://github.com/No-Check9467/Cinderellife-English/releases/latest">Download the patch</a>
+    <a class="btn ghost" href="#install">How to install</a>
+    <p class="meta">Version 0.9 beta · 18 MB · works on Citra / Azahar and real 3DS (Luma3DS)</p>
+  </header>
+
+  <div class="shots">
+    <figure><img src="images/hosting.png" alt="Hosting a guest: English speech bubble and three English reply choices" loading="lazy">
+      <figcaption>Hosting conversations</figcaption></figure>
+    <figure><img src="images/dialogue.png" alt="A guest's line in English during a hosting session" loading="lazy">
+      <figcaption>Every guest's story</figcaption></figure>
+    <figure><img src="images/popups.png" alt="Redrawn popups: Let's Host!, Hosting Complete!, Fever!, Talk 1 and Food Order" loading="lazy">
+      <figcaption>Popups redrawn in English</figcaption></figure>
+  </div>
+
+  <section>
+    <div class="cols">
+      <div>
+        <span class="tag">Translated</span>
+        <ul>
+          <li>All story, request and hosting dialogue (about 66,000 lines)</li>
+          <li>Menus, messages, items, shops, guests and topics</li>
+          <li>The card word puzzles, rebuilt with English words</li>
+          <li>Interface text built into the game program (save/load, profile, gym, beauty salon, banners)</li>
+          <li>Buttons, signs, titles and popups drawn in images, redrawn in the original style</li>
+          <li>Staff roles in the credits</li>
+        </ul>
+      </div>
+      <div>
+        <span class="tag">Kept in Japanese</span>
+        <ul>
+          <li>The title-screen logo, and the game's name and icon on the HOME Menu</li>
+          <li>Staff names in the credits</li>
+          <li>The autograph on the idol's photo</li>
+        </ul>
+        <p class="meta">Money stays in yen. Voice clips are unchanged.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="install">
+    <h2>How to install</h2>
+    <p>You need your own copy of <b>Girls RPG Cinderellife</b> (Japan, title ID <code>0004000000065900</code>). The patch does not contain the game.</p>
+
+    <h3>Citra / Azahar emulator</h3>
+    <ol>
+      <li>Unzip the patch.</li>
+      <li>In the emulator, right-click the game and choose <b>Open Mods Location</b> (or open <code>%APPDATA%\Citra\load\mods\</code>).</li>
+      <li>Copy the folder <code>Citra\0004000000065900</code> there, so you have <code>load\mods\0004000000065900\romfs</code> and <code>…\exefs\code.ips</code>.</li>
+      <li>Start the game.</li>
+    </ol>
+
+    <h3>Citra / Azahar on Android</h3>
+    <ol>
+      <li>Find the emulator's user folder (the one you picked on first launch; older Citra builds use <code>Internal storage/citra-emu</code>).</li>
+      <li>Copy <code>Citra/0004000000065900</code> into <code>&lt;user folder&gt;/load/mods/</code> (create <code>load</code> and <code>mods</code> if they don't exist).</li>
+      <li>Fully close the emulator and start the game again.</li>
+    </ol>
+
+    <h3>Real 3DS (Luma3DS custom firmware)</h3>
+    <ol>
+      <li>Install your copy of the game as usual.</li>
+      <li>Open the patch's <code>3DS-SD-card-root</code> folder and copy the <code>luma</code> folder inside it to the <b>root</b> of your SD card, merging with the existing one.
+        You must end up with <code>SD:/luma/titles/0004000000065900/</code>, <b>not</b> <code>SD:/3ds/luma/…</code>.</li>
+      <li>Hold <b>SELECT</b> while powering on, turn on <b>Enable game patching</b>, and save.</li>
+      <li>Start the game.</li>
+    </ol>
+    <p class="meta">Still Japanese everywhere? The folder is in the wrong place, or its name isn't exactly <code>0004000000065900</code>.
+      Use a clean, unpatched Japanese copy and don't combine this patch with another one.</p>
+    <p class="meta">To uninstall, delete the <code>0004000000065900</code> folder you copied.</p>
+  </section>
+
+  <section>
+    <h2>Reporting problems</h2>
+    <p>Found Japanese text, cut-off lines or a typo? Open an issue on the
+      <a href="https://github.com/No-Check9467/Cinderellife-English/issues">issues page</a> with a screenshot and where it happened.</p>
+  </section>
+
+  <section>
+    <h2>Credits</h2>
+    <p>Solo fan project, made with Citra, Python and Git.</p>
+    <p class="meta">Everything is translated from the original Japanese game files.
+      Girls RPG Cinderellife is © LEVEL-5. This is an unofficial fan project, not affiliated with or endorsed by LEVEL-5.</p>
+  </section>
+
+  <footer>Cinderellife English · fan translation patch</footer>
+</div>
+</body>
+</html>
